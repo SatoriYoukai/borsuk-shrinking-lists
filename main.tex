@@ -1,0 +1,1028 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sharp thresholds for equivariant covers and shrinking lists in four dimensions},pdfauthor={Siyuan Li}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\V}{V}
+\newcommand{\dist}{\operatorname{diam}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\title{Sharp thresholds for equivariant covers\\and shrinking lists in four dimensions}
+\author{Siyuan Li}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+In $\R^4$, take the smallest ball containing a regular tetrahedron.
+Retain the points within unit distance of all four vertices and at
+signed height at most $1/2$ above their hyperplane. When can five sets of diameter less than
+one, permuted by the three tetrahedral half-turns, cover this region?
+We find the exact interval of failure in squared radius,
+$[0.301678156\ldots,0.356022391\ldots]$.
+The answer is unchanged if we instead give each point a nonempty
+color list that may depend on the finite diameter-one configuration
+under consideration. The lists must respect the group action, be
+disjoint at unit distance and only shrink when points are added.
+On this interval tests of at most nine points already rule out five colors.
+Six colors suffice throughout this interval. Without the enclosing ball constraint
+only the upper threshold remains. This gives a sufficient condition
+for a five-part Borsuk partition in terms of four centers of unit balls
+containing the set.
+\end{abstract}
+
+\section{Two covering problems}
+
+Let $\V=(\mathbb Z/2\mathbb Z)^2$. Take four unit vectors $v_j$ in
+$\R^3$, indexed by $j\in\V$, with $v_j\cdot v_k=-1/3$ for $j\ne k$.
+For $0<r\le1$ put $R=\sqrt r$, $p_j=(R v_j,0)$ and $P=\{p_j:j\in\V\}$.
+The three nonidentity translations of $\V$ act by the three half-turns
+of the regular tetrahedron $P$, leaving the last coordinate fixed.
+We study the regions
+\begin{align*}
+ U_r&=\{(x,t)\in\R^3\times\R: t\le 1/2,\ |(x,t)-p_j|\le1
+                    \ \text{for all }j\},\\
+ \Omega_r&=U_r\cap\overline B(0,R).
+\end{align*}
+The height cut is natural for a set of diameter one. One of the two
+choices of vertical direction puts the set below height $1/2$,
+since its range of heights is at most one.
+
+In either region consider two problems. In each, choose a finite color
+set $C$ and an action of $\V$ on $C$. Five colors suffice if \emph{some}
+action on five labels works. Failure rules out \emph{every} action.
+A \emph{fixed cover} consists of sets $E_i$ of diameter strictly less
+than one whose union is the whole region and for which $gE_i=E_{gi}$.
+We allow overlaps, empty sets and arbitrary boundaries.
+
+For the second problem, consider all finite subsets $X$ of the region
+with $\dist X=1$. A \emph{shrinking list rule} assigns each $x\in X$
+a nonempty $L_X(x)\subseteq C$ subject to
+\begin{align}
+ L_X(x)\cap L_X(y)&=\varnothing &&(|x-y|=1),\label{disj}\\
+ L_{X'}(x)&\subseteq L_X(x) &&(X\subseteq X'),\label{mon}\\
+ L_{gX}(gx)&=gL_X(x) &&(g\in\V).\label{eq}
+\end{align}
+Here $X'$ ranges over the same family as $X$. By \eqref{disj}, \emph{every} choice from the lists gives a partition
+of $X$ into sets of smaller diameter, since $X$ is finite.
+A fixed cover gives such a rule by recording all labels of members
+containing the point. For shrinking lists we allow the labels to
+depend on the entire set $X$.
+
+Define $\rho=(12+3\sqrt7)/56=0.356022391\ldots$ and let
+$r_0=0.301678156\ldots$ be the unique solution of
+\begin{equation}\label{rzero}
+ 2r+(2-1/\sqrt3)\sqrt r-\frac{1-1/\sqrt3}{2\sqrt r}=1 .
+\end{equation}
+The left side is strictly increasing and crosses one between $.30167$
+and $.30168$.
+
+\begin{theorem}\label{main}
+For either problem, the values of $0<r\le1$ for which five colors
+do not suffice are exactly
+\[
+ \begin{array}{c|c}
+ \text{region}&\text{interval of failure}\\ \hline
+ \Omega_r &[r_0,\rho]\\
+ U_r &(0,\rho]
+ \end{array}
+\]
+The same holds with the additional cut $t\ge-1/2$.
+The positive results give closed covers. In $\Omega_r$ six colors
+always suffice. When five fail for shrinking lists, they already
+fail on the subfamily of sets $X$ containing $P$ with $|X|\le9$.
+\end{theorem}
+
+For such $X\subseteq\Omega_r$ the least enclosing ball is
+$\overline B(0,R)$, since the average of $|a-p_j|^2$ over $j$ is
+$|a|^2+r$ for every $a\in\R^4$.
+The lower bounds concern a common rule across configurations.
+They do not preclude choosing partitions independently or breaking
+the symmetry, and do not determine the Borsuk number of $\R^4$.
+
+\begin{corollary}\label{criterion}
+Let $X\subset\R^4$ have diameter one. If the centers of four
+closed unit balls containing $X$ form a regular tetrahedron of
+squared edge length greater than
+\[
+ 8\rho/3=(4+\sqrt7)/7=0.949393044\ldots ,
+\]
+then $X$ can be partitioned into at most five sets of diameter
+strictly less than one.
+\end{corollary}
+
+\begin{proof}
+Place the centers at $P$. Their squared edge length is $8r/3$,
+so $r>\rho$. Averaging the four ball inequalities gives $r\le1$.
+Orient the last coordinate to put $X$ in $U_r$. Restrict the
+fixed cover to $X$ and assign overlaps arbitrarily.
+\end{proof}
+
+\paragraph{Previous bounds.}
+The proof of \cite[Proposition~2]{P} treats squared edge length $.95$
+by ruling out unit pairs in a cap and four nearest-vertex cells.
+Its pair estimates use just the four unit balls and the height cut.
+As these cells are compact and convex, a longer pair would also
+give a unit pair. This yields a fixed cover of $U_r$ at that value,
+and shrinking the tetrahedron about its center extends the criterion
+to longer edges by convexity of the set of permissible centers.
+Corollary~\ref{criterion} lowers the threshold. Sharpness applies
+only to the common equivariant rules in Theorem~\ref{main}.
+
+For early symmetry tests see \cite[Section~B]{R}. The progress notes
+\cite{N} also report unit-star tests against specific labels and a
+six-site example under the full tetrahedral rotation group.
+Sager611 \cite{S} excludes fixed half-turn invariant covers of
+$\Omega_r$ by five sets
+for $.31675\le r\le.356022$. The companion mesh construction
+\cite{M} reports diameter at most $.9998$ for $.35625\le r\le.363$
+and covers neighborhoods of regular shapes as well.
+We locate the exact upper transition for the regular shape without
+asserting a uniform diameter margin as $r$ approaches $\rho$.
+
+We use the axis points and the orbit argument from \cite{S}.
+Some conflicts there have length greater than one. Such a pair
+cannot even belong to one $X$, so it cannot force disjoint lists.
+Our proof uses exact unit edges. We check compatibility just for the
+points needed together, allowing the lists to shrink separately
+in different configurations.
+
+Sections~\ref{stars}--\ref{pair} give the lower bounds.
+Section~\ref{radial} reduces the analysis of one cell to three
+types of rays. Sections~\ref{high} and \ref{threshold} construct
+the five-set covers, and Section~\ref{upper} gives six sets.
+All terminating decimals in inequalities are exact.
+
+\section{Unit edges and compatible stars}\label{stars}
+
+A \emph{compatible star} consists of a center $x$ and a nonempty finite
+set of leaves $y$ at distance one from $x$, with all leaf distances at
+most one. Throughout the lower bounds $r\le\rho<3/8$, so
+$|p_j-p_k|^2=8r/3<1$ for distinct vertices. We can thus adjoin $P$
+to any compatible star in either region and still have diameter one.
+
+For every ordered unit pair $x,y$ put
+\[
+ D(x,y)=L_{P\cup\{x,y\}}(x).
+\]
+A rule even just for the sets containing $P$ gives
+\begin{align}
+ D(x,y)\cap D(y,x)&=\varnothing,\qquad D(gx,gy)=gD(x,y),\label{direction}\\
+ \bigcap_{y\ \mathrm{a\ leaf}}D(x,y)&\ne\varnothing
+       \quad\text{for every compatible star at }x .\label{star}
+\end{align}
+Indeed, the list at the center in the star enlarged by $P$ is contained
+in every set in the intersection by \eqref{mon}.
+
+Conversely, given \eqref{direction} and \eqref{star}, intersect
+$D(x,y)$ over all unit neighbors $y$ of $x$ in $X$, using $C$ when
+$x$ has no unit neighbor in $X$. These lists satisfy all three requirements.
+For an invariant candidate set containing $P$, the same equivalence
+holds when we test just its subsets containing $P$ of size at most
+$n\ge6$, if \eqref{star} is
+required precisely when the star together with $P$ has at most $n$
+points.
+
+A related translation between colors on stars and sets indexed by
+pairs occurs in the universal graph of Erd\H{o}s et al.\
+\cite[Definitions 1.3--1.4 and Lemma 1.2]{E}. There all leaf sets
+of bounded size are used. Here the leaves must be geometrically
+compatible, and we retain equivariance without completing either
+direction set to the complement of the other.
+
+For each color $i$ the condition $i\in D(x,y)$ describes an asymmetric
+relation on unit pairs. We need neither transitivity nor a representation
+by functions. For instance, a special case is to take all colors with
+$f_i(x)<f_i(y)$ for five real functions on the region. In the intervals of failure,
+if this prescription is equivariant, our proof gives a compatible star where no function is
+strictly smaller at the center than at every leaf. No continuity is assumed.
+
+\section{Three axes force a common color}\label{axes}
+
+Take $\sqrt3\,v_j$ to be the four sign triples with product $+1$.
+The group $\V$ acts by changing any two coordinate signs.
+Suppose there is a rule with five colors, padding a smaller palette
+with unused fixed colors if necessary. We work in $\Omega_r$,
+always keeping $|t|\le1/2$. Write $e_i$ for the three coordinate
+unit vectors. For a height $u>0$ to be specified, take two layers
+of six axis points each,
+\[
+ M=(\epsilon e_i/2,\tau u),\qquad
+ \overline M=(-\epsilon e_i/2,\tau u),\qquad \epsilon,\tau\in\{1,-1\}.
+\]
+They are at unit distance in each displayed pair.
+
+\paragraph{The color action.}
+The set $D(M,\overline M)$ is nonempty by a one-leaf star.
+The subgroup $H_i$ of order two fixing the $i$th coordinate preserves it.
+Every color in it has stabilizer contained in $H_i$, since any element
+outside $H_i$ swaps the endpoints. Without a free orbit each axis
+would require a two-element orbit with stabilizer exactly $H_i$.
+The three subgroups are distinct and stabilizers are constant on
+orbits since $\V$ is abelian. This would require six colors.
+Thus there are four ordinary colors forming a regular orbit and
+one fixed color $*$.
+
+Along each axis the two direction sets are disjoint nonempty
+unions of $H_i$-orbits of ordinary colors. They must be complementary pairs.
+In each layer encode an ordinary color by its sign triple $p$,
+putting $p_i=\epsilon$ if it belongs to $D(M,\overline M)$.
+These triples transform by the same sign changes as the coordinates.
+Thus in layer $\tau$ they are precisely the four triples of one
+product $\sigma_\tau$. The two layers can use different encodings.
+Indeed, opposite axis points from different layers have squared
+distance $1+4u^2>1$ and cannot be tested together.
+
+\paragraph{Two implications for stars.}
+Let $Z$ be a unit neighbor of $M$, and $Z^*$ its image under the
+nonidentity element of $H_i$. If $\overline M,Z,Z^*$ are compatible
+leaves at $M$, then
+\begin{equation}\label{force}
+ D(M,\overline M)\subseteq D(M,Z).
+\end{equation}
+By \eqref{star}, at least one of the two colors on the left is
+common to all three directions. The half-turn preserves this star
+and exchanges the two colors, proving the inclusion.
+
+For positive $g,h$ with $2\sqrt3g<1$, introduce points
+\begin{equation}\label{cube}
+ Y=(gq,-\tau h),\qquad q\in\{1,-1\}^3,\qquad
+ 3g^2+g+(u+h)^2=3/4 .
+\end{equation}
+When $q_1q_2q_3=-\sigma_\tau$, such a point has three unit neighbors
+$M_i=(-q_i e_i/2,\tau u)$. Its squared distance to each $\overline M_i$
+is $1-2g$. As the whole quartet of $Y$ points of that product and
+height has diameter less than one, \eqref{force} applies to
+$D(M_i,Y)$. The three pairs of colors thereby forced cover all ordinary
+colors. Indeed, a missed triple would have to be $q$.
+The three $M_i$ are mutually compatible. Hence by
+\eqref{direction} and \eqref{star},
+\begin{equation}\label{fixed}
+ *\in D(Y,Z)
+ \quad\text{if } |Y-Z|=1 \text{ and } |Z-M_i|\le1
+ \text{ for all three }i .
+\end{equation}
+We will first force $*$ at both ends of a unit edge. Near the lower
+threshold we need a second step, forcing an ordinary color instead.
+
+\section{Forcing the fixed color at both ends}\label{one}
+
+Suppose $.309\le r\le\rho$. Let $w>0$ solve $2w^2+(1+1/\sqrt3)w=1/2$. In \eqref{cube} put
+$\sqrt3g=\ell$ and $h=1/2$, using either row at $1/3$.
+\[
+\begin{array}{c|cc}
+ r&\ell&u\\ \hline
+ [.309,1/3]& w&w\\[2pt]
+ [1/3,\rho]&\sqrt3(7-\sqrt7)/28&(5\sqrt7-7)/28
+\end{array}
+\]
+Both rows satisfy
+\begin{equation}\label{params}
+ \ell^2+\ell/\sqrt3+(1/2+u)^2=3/4,\qquad
+ .242<\ell<.270,\quad .222<u<.243 .
+\end{equation}
+These bounds follow from $1.732<\sqrt3<1.733$,
+$2.645<\sqrt7<2.646$ and $.242<w<.2426$ by substitution.
+
+Take all twelve $M$ and all sixteen $Y$ points. Their squared norms
+$1/4+u^2$ and $1/4+\ell^2$ are at most the left endpoint of the
+corresponding row. Their largest squared distances to $P$ are bounded by
+\[
+ \tfrac14+u^2+r+\sqrt{r/3},\qquad \tfrac14+(\ell+\sqrt r)^2 .
+\]
+These increase with $r$. Both are below one at the right endpoint
+of the first row. Both equal one at $\rho$ in the second row, since
+$\sqrt\rho=\sqrt3(7+\sqrt7)/28$.
+
+If the products $\sigma_\tau$ agree, take two $Y$ points at opposite
+heights with the same sign triple of product $-\sigma_\tau$.
+They are at distance one. If the products differ, keep the $Y$
+point of negative product and use a positive-product point at the
+other height with one coordinate sign changed. For that point only,
+replace $\ell,1/2$ by $Q,H(Q)$ where
+\[
+ s(Q)=\sqrt{3/4-Q^2-Q/\sqrt3},\qquad H(Q)=s(Q)-u,\qquad \ell\le Q\le .36 .
+\]
+Equation~\eqref{cube} still holds. We have $H(\ell)=1/2$ and $H$
+decreases but stays positive. The squared separation is
+\[
+ f(Q)=\ell^2+Q^2-2\ell Q/3+(1/2+H(Q))^2 .
+\]
+Clearly $f(\ell)>1$. Since $.577<1/\sqrt3<.578$, we have
+$.64<s(.36)<.643$ and hence $H(.36)<.421$. Thus
+\[
+ f(.36)<.27^2+.36^2-2\cdot.27\cdot.36/3+.921^2<1,
+\]
+where $\ell^2-2\ell\cdot .36/3$ increases for $\ell>.12$.
+Choose a root $f(Q)=1$ and include all eight corresponding
+points of positive product, four at each height.
+
+These eight points are in $\Omega_r$, since
+\[
+ \frac{d}{dQ}\big(Q^2+H(Q)^2\big)
+ =-\frac1{\sqrt3}+\frac{u(2Q+1/\sqrt3)}{s(Q)}
+ <-.57+\frac{.243\cdot1.30}{.64}<0
+\]
+and the squared norm at $\ell$ is $\ell^2+1/4\le r$.
+Their squared distances to $P$ are at most $2r+2Q\sqrt r/3<1$,
+as their directions agree with tetrahedron vertices.
+
+In both cases each point of the chosen pair is on the same side of
+the horizontal plane as the three axis neighbors of the other.
+Its squared distance to each such neighbor is at most
+\[
+ \tfrac14+.36^2+.36/\sqrt3+\tfrac14<1.
+\]
+Thus \eqref{fixed} forces $*$ in both directions along a unit edge,
+contradicting \eqref{direction}. The two stars are used separately.
+
+\section{Forcing an ordinary color at both ends}\label{pair}
+
+Suppose $r_0\le r\le.309$. Bring the $Y$ points closer to the horizontal plane, slide their
+horizontal coordinates, and use one more pair of points.
+
+\paragraph{The first step.}
+Set
+\[
+ h=\sqrt{(r_0-1/4)/r_0},\quad
+ g=(\sqrt{1-h^2}-R)/\sqrt3,\quad
+ u=\sqrt{3/4-3g^2-g}-h .
+\]
+At $r_0$, $\sqrt3 g=(1-2r_0)/(2\sqrt{r_0})$ and $u=\sqrt{r_0-1/4}$
+by \eqref{rzero}. We use the rational bounds
+\begin{equation}\label{slack}
+ .41388<h<.41389,\qquad .2046<g<.2085,\qquad .2272<u<.2341.
+\end{equation}
+These follow by squaring, using $.30167815<r_0<.30167816$
+from \eqref{rzero}. Since
+$du/dR=(2\sqrt3g+1/\sqrt3)/(2(u+h))<1.03$,
+we have $d(u^2)/dr<1$, so $1/4+u^2\le r$.
+
+Each $M$ has squared distance at most $2r+R/\sqrt3<1$ from each
+contact. The squared norm $3g^2+h^2$
+of each $Y$ decreases from $r_0$. Its distance to each contact is
+at most $\sqrt{(R+\sqrt3g)^2+h^2}=1$. Thus both layers of axis
+points and all sixteen $Y$ points are available.
+
+\paragraph{Forcing an ordinary color.}
+Fix an ordinary color and let $p,p'$ be its codes in the lower and
+upper axis layers respectively. We seek $Z,Z'$ at positive and negative
+heights, with $|Z-Z'|=1$. We require $Z$ to be a unit neighbor of
+two lower axis points
+\[
+ M_i=(-p_i e_i/2,-u),\qquad M_j=(-p_j e_j/2,-u),\qquad i\ne j,
+\]
+and of a lower $Y$ satisfying \eqref{fixed} with $Z$.
+Use the reversed construction for $Z'$ with $p'$.
+The two pairs forced by \eqref{force} from the lower axes to $Z$
+cover all ordinary colors except the chosen one, since only $p$
+can agree in both coordinates. The lower $Y$ forces $*$ toward $Z$.
+Thus with $M_i,M_j,Y,Z'$ as leaves at $Z$, \eqref{star} forces
+the chosen color into $D(Z,Z')$. The same color is forced into
+$D(Z',Z)$, which is impossible.
+
+We construct the points, verify the scalar bounds, and then check
+membership and compatibility for all the stars used in this argument.
+
+\paragraph{Two choices of coordinates.}
+For absolute height $z$ define
+\[
+ V_z=\tfrac34-(u+z)^2,\qquad
+ W=3g^2+(h+z)^2-\tfrac14-(u+z)^2,\qquad c=\frac{a-W}{2g}.
+\]
+Take $a$ to be the larger root of
+\begin{equation}\label{zm}
+ f(a)=2a^2+a+b^2-V_z=0,\qquad
+ \begin{cases}
+ b=c, & .45\le z\le .488 \quad\text{(I)},\\
+ b=2a-c, & .23\le z\le .32 \quad\text{(II)}.
+ \end{cases}
+\end{equation}
+In each range this root exists and varies continuously, as shown below.
+
+For type I write $\eta=\sigma_-\sigma_+$. In coordinate order $i,j,k$,
+with $k$ the remaining axis, put
+\[
+ Z=(p_i a,p_j a,-\eta p_k c,z),\qquad
+ Y=(g p_i,-g p_j,g\eta p_k,-h).
+\]
+The sign product at $Y$ is $-\sigma_+$. Equation~\eqref{zm} gives
+unit distances from $Z$ to both specified axis points. Since the
+horizontal inner product of $Z$ and $Y$ is $-gc$ and $a-2gc=W$,
+we also have $|Z-Y|=1$.
+Use the same formulas for $Z'$ with $p'$ and reversed heights.
+
+If $p,p'$ agree in at least one coordinate, choose it as the
+common axis of the two pairs of axes, assigning one remaining axis
+to each pair. Use type I at both ends with the same $z$.
+According as $p,p'$ agree in three, one or two positions, the squared
+distance is respectively
+\[
+ 4z^2+2(a+c)^2,\qquad 4z^2+2(a-c)^2,\qquad 4z^2+2(a^2+c^2).
+\]
+Each is below one at $.45$ and above one at $.488$, so a root
+of $|Z-Z'|=1$ exists in between.
+
+If $p'=-p$, we may swap layers and apply a half-turn so that
+$p=(1,1,1)$ and $p'=(-1,-1,-1)$. Swapping merely renames the layers.
+Both are within $|t|\le1/2$ and we make no assumption of reflection
+symmetry of the lists.
+Use type II for $Z$ and type I with absolute height $.48$ for $Z'$,
+writing its parameters as $a',c'$. Take
+\[
+ Z=(a,a,b,z),\qquad Y=(-g,-g,g,-h),\qquad
+ Z'=(-c',-a',-a',-.48).
+\]
+Here the lower $Y$ has the required positive product and the three
+unit distances at $Z$ still hold, since $2a-b=c$. Now
+\begin{equation}\label{sep}
+ |Z-Z'|^2=(z+.48)^2+(a+c')^2+(a+a')^2+(b+a')^2
+\end{equation}
+crosses one between $.23$ and $.32$.
+
+\paragraph{Scalar bounds for type I.}
+Throughout \eqref{slack}, $W$ increases with $z$, and with $g$
+at fixed $z,h$ since $u$ decreases with $g$.
+In type I, $.227<V_z<.292$ and $.1538<W<.183$.
+On $.16\le a\le.21$ we have $-.057<c<.14$. Thus $f$ is
+strictly increasing there and $f(.16)<0<f(.21)$, using
+$|c|<.057$ at $.16$. This proves the assertion about the root.
+
+To bound it using only the endpoints in $g$, keep $z,h$ fixed
+and allow $.2046\le g\le.2085$. With primes denoting differentiation
+in $g$ in this paragraph only,
+\[
+ 2.3<V_z'=(z+u)(6g+1)/(u+h)<2.65,\qquad W'=V_z'+6g .
+\]
+Differentiating $a=W+2gc$ and \eqref{zm}, with $D=2g(4a+1)+2c>0$,
+gives
+\[
+ Da'=2gV_z'+2c(W'+2c)>0,\quad
+ D(a+c)'=(1+2g)V_z'-(4a+1-2c)(W'+2c)<0 .
+\]
+Indeed $.4092\cdot2.3>.114\cdot4.2$ and
+$1.417\cdot2.65<1.36\cdot3.4$. Thus $c$ decreases and $a-c$
+increases with $g$.
+
+The following open bounds suffice.
+\[
+\begin{array}{cc|cc}
+ z&g&a&c\\\hline
+ .45&.2046&(.195,.196)&(.100,.103)\\
+ .48&.2046&(.1767,.1769)&(.029,.030)\\
+ .48&.2085&(.1827,.183)&(.008,.010)\\
+ .488&.2046&(.1703,.1706)&(.006,.008)\\
+ .488&.2085&(.176,.1763)&(-.015,-.014)
+\end{array}
+\]
+For a direct check use $.23404<u<.23406$ at $g=.2046$ and
+$.22726<u<.22728$ at $g=.2085$, from the formula for $u$.
+Bound $V_z,W$ from below using the upper $u$ and lower $h$
+in \eqref{slack}, and conversely for their upper bounds.
+At each stated endpoint of $a$ substitute both bounds on $W$
+in $c=(a-W)/(2g)$. In each row this gives an interval avoiding zero.
+At the left endpoint the larger $c^2$ gives $2a^2+a+c^2$
+below the lower $V_z$, and at the right endpoint the smaller $c^2$
+puts it above the upper $V_z$. Substitution of the resulting interval
+for $a$ gives the last column.
+
+Hence $0<a\pm c<.30$ at $.45$ (use $c>-.057$ for $a-c$),
+while $a\pm c>.157$ at $.488$. The first crossing follows from
+$4\cdot .45^2+2\cdot.30^2<1<4\cdot.488^2+2\cdot.157^2$.
+At $.48$ we obtain $.176<a'<.184$ and $.007<c'<.030$.
+
+\paragraph{Scalar bounds for type II.}
+Here $.4429<V_z<.541$ and $.0747<W<.120$.
+On $.26\le a\le.33$ the quantity $b=2a-(a-W)/(2g)$ decreases
+with $a$, with $-.445<db/da<0$ and $.035<b<.185$. Thus $f$ increases strictly and
+$f(.26)<0<f(.33)$, giving the continuous larger root.
+At $z=.23$ we have $W<.086$, so $b<.103$.
+At $z=.32$ we have $W>.1071$ and $V_z<.451$. Then
+$f(.266)<0$ by $.266+2\cdot.266^2+.185^2<.4429$,
+while $a=.28$ gives $b>.13$ and $f(.28)>0$.
+Thus at this endpoint $a>.266$ and $b>.13$.
+An upper and a lower bound for \eqref{sep} at the respective ends are
+\[
+ .71^2+.36^2+.514^2+.287^2<1,\qquad
+ .80^2+.273^2+.442^2+.306^2>1 .
+\]
+
+\paragraph{Membership in $\Omega_r$.}
+For either type put
+\[
+ a_0=\tfrac34-u^2-r-2uz,\qquad
+ c_0=\frac{a_0-W}{2g}=\sqrt3 R-hz/g
+\]
+and let $b_0=c_0$ or $2a_0-c_0$ as appropriate. The last identity
+uses $(R+\sqrt3g)^2+h^2=1$. By \eqref{zm},
+\[
+ |Z|^2=r-(a-a_0),\qquad f(a_0)=2a_0^2+b_0^2+z^2-r .
+\]
+The latter is convex in $z$. At the endpoints the following upper
+bounds follow by substitution of \eqref{slack},
+$.54925<R<.55588$ and $1.732<\sqrt3<1.733$.
+\[
+\begin{array}{c|cccc}
+ z&.45&.488&.23&.32\\\hline
+ |a_0|&.193&.175&.293&.252\\
+ |b_0|&.071&.037&.102&.201
+\end{array}
+\]
+In all four columns $2a_0^2+b_0^2+z^2<.30167$. Thus $f(a_0)<0$,
+and $a>a_0$ since $a$ is the larger root.
+
+Write $x$ for the horizontal part of $Z$. The largest squared
+distance to $P$ is $|Z|^2+r+2(R/\sqrt3)A(x)$, where
+$A(x)=\max_j(-\sqrt3 v_j\cdot x)$. In type I,
+$A(x)\le2a+|c|<.56$, giving a bound $.618+.642\cdot .56<1$.
+In type II, $A(x)=2a-b$ since $a>b>0$.
+Using $|Z|^2=r-a+a_0$ and $2R/\sqrt3<.642$ gives the bound
+\[
+ .618+.293+.284\cdot .33-.642\cdot .035<1 .
+\]
+The height is below $1/2$ and the same checks apply to $Z'$.
+
+\paragraph{Compatibility.}
+To apply \eqref{force} to $M_i,Z$, the squared distance from
+$\overline M_i$ to $Z$ is $1-2a<1$, and the half-turn moves $Z$
+by squared distance at most $4(.33^2+.185^2)<1$.
+On the same side of height zero, an axis point and $Z$ have squared
+distance at most $2r+.33<1$. This permits \eqref{fixed} at $Y$
+with $Z$ as fourth leaf. On the same side, any $Y$ and $Z$ have
+horizontal separation at most
+$\sqrt3g+\sqrt{2\cdot.33^2+.185^2}<.87$ and height difference
+less than $.19$. An axis point and $Y$ on that side have squared
+distance at most $2r+g<1$. Thus the two axis points, $Y$ and $Z'$
+are compatible leaves at $Z$, and conversely for $Z'$.
+The two applications of \eqref{star} now give the claimed contradiction.
+
+\paragraph{Removing the enclosing ball.}
+The largest squared distance from $(x,t)$ to a point of $P$ is
+\[
+ |x|^2+t^2+r+2R\max_j(-v_j\cdot x).
+\]
+This increases with $r$, since $\sum_jv_j=0$. Thus $U_r$ contains
+$\Omega_\rho$ for $r\le\rho$, even with the same additional cut
+$t\ge-1/2$ imposed on both regions. The stars constructed in $\Omega_\rho$ are still compatible with all four new centers. Hence the
+same contradiction applies to lists for the sets containing these
+centers. This proves the lower bounds of Theorem~\ref{main}.
+
+\paragraph{How small are the tests?}
+Every star uses at most four leaves, so each test, including the four
+centers, needs at most nine points. In $\Omega_r$ each such test is
+separately five-colorable. Give $P$ one color. If five other points
+$x_i$ remain, two can share a color since
+\[
+ \sum_{i<j}|x_i-x_j|^2=5\sum_i|x_i|^2-\Big|\sum_i x_i\Big|^2
+ \le25r<10 .
+\]
+Thus four more colors suffice.
+
+In fact the candidate points for $\Omega_r$ can be fixed in advance
+as a finite invariant set $S$. Use $P$, all axis points and all
+listed $Y$ points, including the extra eight in Section~\ref{one}.
+For that construction $|S|\le40$. In the two-step case take instead the original
+sixteen $Y$ points and all the $Z,Z'$ pairs needed for the finitely
+many encodings, including half-turns. Choose one root for each of
+the four crossing formulas, using the same type II coordinates
+up to half-turns and reversal of heights.
+
+\paragraph{Less symmetry on $S$.}
+Call the $Y,Z,Z'$ points outer points. Those on the same side of
+height zero have diameter less than one. In Section~\ref{one} this
+follows from $.72^2+1/4<1$. In the two-step case we have already
+checked the pairs involving $Y$. Type I points have horizontal
+norm at most $\sqrt{.309-.45^2}<.33$ and type II at most $.503$.
+Thus for pairs involving type I use
+$(.33+.503)^2+(.488-.23)^2<1$. On either side, type II points
+have the same height and differ by changing two coordinate signs,
+giving distance at most $2\sqrt2\cdot.33<1$.
+
+Without symmetry, group the positive axis directions $+e_i$ in
+both layers together. Put the remaining axis points with outer
+points by height sign. Indeed, axis points off opposite directions
+have squared distance at most $1/2+4\cdot .243^2<1$, and we have
+checked that each outer point is compatible at distance strictly
+less than one with all axis points on its side.
+For $r<\rho$ put $P$ in the first group, since all its distances
+to the axes are then strictly below one. At $\rho$ use a fourth
+group for $P$. Three groups are necessary when $r<\rho$.
+Writing $M_i^\pm$ for the two signs of axis $i$ at height $u$
+and $Y(q)$ for \eqref{cube} at $-h$, the five points
+\[
+ M_1^+,\ M_1^-,\ Y(+,-,+),\ M_2^+,\ Y(-,-,-)
+\]
+form a cycle of unit edges. All other distances are at most one
+by \eqref{cube}, so the cycle even occurs in a single test with $P$.
+
+Every proper subgroup of $\V$ allows a five-set cover of $S$.
+It suffices by relabeling to keep the half-turn about $e_1$.
+Use two groups for all outer points and the axis points of
+direction $+e_1$, grouped by height sign. Take the points of
+direction $-e_1$ with the two vertices of $P$ having negative
+first coordinate. For each remaining vertex of $P$, group it
+with the axis points on axes 2 and 3 whose directions have positive
+dot product with it. This gives one group per remaining vertex.
+The half-turn fixes the first three groups and exchanges the last
+two. The preceding estimates apply since each vertex is strictly
+within unit distance of an axis point with positive dot product.
+These comparisons concern $S$ alone.
+
+\section{Four cells and three radial directions}\label{radial}
+
+We turn to the upper bounds. Keep the coordinates of Section~\ref{axes}. Set
+\[
+ A(x)=\max_j(-\sqrt3\,v_j\cdot x).
+\]
+It is nonnegative since the four vectors sum to zero. For
+$X=(x,t)$ the four ball constraints are equivalent to
+\begin{equation}\label{contact}
+ |x|^2+t^2+2\sqrt{r/3}\,A(x)\le 1-r .
+\end{equation}
+Use the four closed cells $v_i\cdot x=\max_j v_j\cdot x$, including
+all ties. The group permutes these cells and preserves every horizontal
+cut. By symmetry fix the cell of $\sqrt3\,v_i=(1,1,1)$. In it any two
+coordinates of $x$ have nonnegative sum. If the coordinates in
+decreasing order are $a,b,c$, then $A(x)=a+b-c$.
+
+We give a common reduction for two of the covers. Assume
+$1/4<r\le3/8$ and write $k=\sqrt{r/3}$ and $B=1-r$.
+Impose \eqref{contact} alone with a height interval $[-u,v]$
+where $0<u,v<\sqrt B$. To bound a pair's separation in the cell
+we may take heights $-t,s$ with $0\le t\le u$ and $0\le s\le v$.
+For heights of the same sign move the one nearer zero to zero.
+
+For $x\ne0$, let $d=x/A(x)$. This direction is a convex combination
+of permutations of
+\begin{equation}\label{three}
+ \mathbf1=(1,1,1),\qquad e_1,\qquad (1,1,-1)/3 .
+\end{equation}
+Indeed, in sorted coordinates,
+\[
+ (a,b,c)=\tfrac{b+c}{2}\mathbf1+(a-b)e_1
+              +\tfrac{3(b-c)}2\,(1,1,-1)/3 ,
+\]
+with nonnegative coefficients summing to $A(x)$.
+For fixed $d$ we can take $x=\alpha d$ with $0\le\alpha\le \ell(d)$, where
+$|d|^2 \ell(d)^2+2k\ell(d)=J$ and $J=B-t^2$.
+By convexity in $\alpha$ we need only zero and the far endpoint.
+At the latter the squared distance to $(y,s)$ is
+\begin{equation}\label{far}
+ B+|y|^2+s^2+2ts-2\ell(d)(k+d\cdot y).
+\end{equation}
+For every listed vector $d$, we have $d\cdot y\ge -A(y)/3$.
+Indeed, the sum of any two coordinates of $y$ is nonnegative,
+its minimum is at least $-A(y)/3$, and its maximum at most $A(y)$.
+Moreover $A(y)^2/3+2kA(y)\le B$ by Cauchy--Schwarz,
+so $A(y)\le\sqrt3(1-R)<3k$. Thus $k+d\cdot y>0$.
+
+Now $1/\ell(d)=(\sqrt{k^2+J|d|^2}+k)/J$ is convex in $d$.
+Thus any lower bound $c\ge0$ on $\ell(d)(k+d\cdot y)$ at the listed
+vectors extends to their convex hull, by writing the inequality as
+$k+d\cdot y\ge c/\ell(d)$. This reduces \eqref{far} to those vectors.
+The same reduction works for $y$.
+Increasing $t$ to $u$ cannot decrease \eqref{far}, since $\ell(d)$
+decreases. The case $x=0$ is immediate. Similarly take $s=v$.
+
+Thus each endpoint is horizontally zero or on one of the three
+types of rays in \eqref{three}, at the corresponding height limit.
+For a nonzero endpoint at height $b$ its horizontal norm $p$
+satisfies
+\begin{equation}\label{radius}
+ p^2+2kp/|d|=B-b^2 .
+\end{equation}
+
+\section{One cap above the upper threshold}\label{high}
+
+Suppose $\rho<r\le1$. We cover $U_r$ by the cap below height
+$-u$ and the four maximizing cells from $-u$ to $1/2$, including
+the interface in both. Use the constants
+\[
+ k=\sqrt{\rho/3}=\frac{7+\sqrt7}{28},\qquad
+ u=\frac{5\sqrt7-7}{28},\qquad B=1-\rho=\tfrac14+k+u^2 .
+\]
+Here $.344<k<.345$ and $.222<u<.223$.
+This is the geometry of \cite[Proposition~2]{P}, up to reflection
+and a change of cut. For a related single cap and four cells with
+general four-contact data and $r\ge.369$, see \cite{T}.
+
+Since $r>\rho$, \eqref{contact} gives
+\begin{equation}\label{relax}
+ |x|^2+t^2+2kA(x)< B.
+\end{equation}
+
+\paragraph{Four cells.}
+First relax \eqref{relax} to a weak inequality. Apply
+Section~\ref{radial} at parameter $\rho$ with $v=1/2$.
+
+For the three types of nonzero endpoints the horizontal norms satisfy
+\[
+\begin{array}{c|ccc}
+ &\mathbf1 &e_1 &(1,1,-1)/3\\ \hline
+ t=u & <5/8 & =1/2 & <.39\\
+ s=1/2 & <1/2 & <3/8 & <3/8
+\end{array}
+\]
+For the first two columns substitute the indicated bounds for $p$ in
+\eqref{radius}. In the third column the norm at
+height $b$ is $\sqrt{1-b^2}-\sqrt{\rho}$.
+
+The vertical contribution to the squared distance is less than $.725^2$.
+If either vector is zero the horizontal contribution is at most
+$(5/8)^2$. If both are nonzero and one has direction $\mathbf1$,
+the cosine of their angle is at least $1/3$. The horizontal contribution
+is less than $.44$, by checking $p^2+q^2-2pq/3$ at the corners of
+$[0,5/8]\times[0,1/2]$. For two coordinate directions the bound
+is $1/4+(3/8)^2$. For the third type below and the second or third
+above, the cosine is at least $-1/\sqrt3$, giving
+$.39^2+(3/8)^2+2\cdot.39\cdot(3/8)\cdot.58<.47$.
+Only the case of a coordinate direction below and the third type
+above remains. With $Q=\sqrt3/2-\sqrt{\rho}$ the total is at most
+\[
+ \tfrac14+Q^2+Q/\sqrt3+(u+1/2)^2=1.
+\]
+Thus the relaxed diameter is at most one. Under \eqref{relax}
+a nonzero horizontal vector is strictly inside its radial segment.
+Strict convexity of squared distance along it precludes equality.
+Two zero horizontal vectors are closer than one as well.
+
+\paragraph{The cap.}
+By convexity it suffices to exclude two points $(x,-t),(y,-s)$ in
+the cap at distance exactly one. Put $w=|t-s|$, $z=x-y$ and $m=(x+y)/2$.
+Then $w\le\sqrt B-u<.581$ and $|z|^2=1-w^2$. By relabeling coordinates
+and interchanging the points we have $z_1=a=\max_i |z_i|>.46$.
+Using $A(x)\ge x_1+|x_2-x_3|$, $A(y)\ge-y_1+|y_2+y_3|$
+and $t^2+s^2\ge 2u^2+2uw+w^2$, add \eqref{relax} for both points to obtain
+\[
+ 2k(1-a)> 2|m|^2+2uw+w^2/2+2k(|x_2-x_3|+|y_2+y_3|).
+\]
+Define, for $b\ge0$,
+\[
+ \varphi(b)=\min_{p\in\R}\{p^2+2k|p-b/2|\}
+ =\begin{cases}b^2/4 & (b\le 2k),\\ kb-k^2 & (b\ge 2k).\end{cases}
+\]
+Pair $(m_2-m_3)^2$ and $(m_2+m_3)^2$ with the respective absolute
+value terms. Their sum is bounded below by
+$\varphi(|z_2-z_3|)+\varphi(|z_2+z_3|)$.
+The function $b\mapsto\varphi(\sqrt b)$ is concave and vanishes at
+zero, hence is subadditive. As $w^2/2\ge \varphi(\sqrt{2w^2})$,
+we conclude
+\begin{equation}\label{cap}
+ 2k(1-a)>2uw+\varphi\big(\sqrt{2(1-a^2)}\big).
+\end{equation}
+
+If $a\ge.62$, the last term alone is at least $2k(1-a)$.
+For the quadratic branch this follows from $(1+a)/2\ge2k$.
+For the linear branch it amounts to
+$\sqrt{2(1-a^2)}\ge2(1-a)+k$. By concavity it suffices to check
+$.62$ and $\sqrt{1-2k^2}$. At $.62$ the left side exceeds $1.109$
+and the right side is less than $1.105$. The second endpoint is
+covered by the quadratic branch.
+
+Thus $.46<a<.62$, in the linear branch. The bracket in
+\[
+ 2uw< k\big[2(1-a)+k-\sqrt{2(1-a^2)}\big]
+\]
+is decreasing on this interval. Substituting $.46$ gives
+$2uw<.345(1.08+.345-1.25)<.061$, so $w<.14$ and
+$a\ge\sqrt{(1-w^2)/3}>.52$. Substituting $.52$ in turn gives
+$2uw<.345(.96+.345-1.207)<.035$, hence $w<.08$.
+Since $|z_i|\le .62$ and $|z|^2>1-.08^2$,
+\[
+ \|z\|_1\ge 2\cdot.62+\sqrt{1-.08^2-2\cdot.62^2}>1.71 .
+\]
+Indeed, keeping the sum of squares fixed, concentrating it in as few
+coordinates as possible up to the bound $.62^2$ minimizes the sum
+of square roots by concavity.
+On the other hand, $\alpha=v_i\cdot x\ge R-\sqrt{1-u^2}>-.38$
+by the $i$th ball. Averaging the other three ball constraints gives
+\[
+ \alpha^2+2R\alpha/3\le 1-r-u^2<1/4+k .
+\]
+Hence $\alpha<.60$, since $.36+.4R>.36+.4\cdot .596>1/4+k$.
+The same bounds hold for $v_i\cdot y$. As $\pm\sqrt3\,v_i$ run over
+all sign vectors, $\|z\|_1<\sqrt3\cdot .98<1.70$, a contradiction.
+All five sets are compact, so their diameters are strictly less than one.
+\hfill$\square$
+
+\section{One cap below the lower threshold}\label{threshold}
+
+For $r\le3/8$ write $K_r$ for $\Omega_r$ without the height cut.
+We will cover even $K_r$. One set suffices for $r<1/4$.
+For $r\ge1/4$, set $T=\sqrt{r-1/4}$. For $T<\beta<R$ the cap
+$t\ge\beta$ has diameter less than one, since it lies in the ball of
+squared radius $r-\beta^2<1/4$ about $(0,\beta)$.
+It will suffice to bound the four closed maximizing cells in $t\le T$.
+If they have diameter less than one, compactness allows us to
+increase $T$ slightly to $\beta$ and use the cap. Otherwise a sequence
+$\beta\downarrow T$ of failed cuts would give a limiting pair at
+distance at least one in a single cell at $T$.
+
+For $1/4\le r\le1/3$ put
+\[
+ q=\frac{1-2r}{2R},\qquad h=\frac{T}{R}=\sqrt{r-q^2},\qquad
+ F(r)=2r+q/\sqrt3+2Th .
+\]
+Here $F$ is exactly the left side of \eqref{rzero}.
+We show that $F(r)$ is the squared diameter of each cut cell,
+so the proposed cover works for $r<r_0$.
+
+\paragraph{A horizontal estimate.}
+Keep the coordinates of Section~\ref{radial}. For $X=(x,t)$ in the
+cell, \eqref{contact} and Cauchy--Schwarz give
+\[
+ A(x)\le\sqrt3\min\{|x|,q+\delta/(2R)\},\qquad
+ \delta=r-|X|^2 .
+\]
+
+For two vectors in the same cell we claim
+\begin{equation}\label{either}
+ -3x\cdot y\le\max\{|x|A(y),|y|A(x)\}.
+\end{equation}
+The rearrangement inequality lets us take $x=(a,b,c)$ and
+$y=(f,e,d)$ with $f\le e\le d$. We have $b\ge|c|$, $e\ge|f|$.
+Set $v=\max(0,-f)$. If $c\ge-|x|/3$, then
+\[
+ -x\cdot y\le(a-b)v-cd=(a-b-c)v-c(d-v)
+ \le |x|(d+2v)/3\le |x|A(y)/3 ,
+\]
+using $a-b-c\le a$ and $e-f\ge2v$. Otherwise put $u=-c>|x|/3$.
+Then $u\le a<\sqrt7\,u<19u/7$, since $b\ge u$. Hence
+\[
+ -x\cdot y\le(a-u)v+ud
+ \le |y|\sqrt{(a-u)^2/2+u^2}
+ \le |y|(a+2u)/3\le |y|A(x)/3 .
+\]
+Here $2v^2+d^2\le|y|^2$, and the difference of the two squared
+coefficients in the penultimate step is $(a-u)(19u-7a)/18$.
+
+\paragraph{Exact cell diameter.}
+For $X,Y$ in the cell,
+\eqref{either} gives
+\[
+ -x\cdot y\le \min\left\{
+ \frac{|x||y|}{\sqrt3},\ 
+ \frac{q\max(|x|,|y|)}{\sqrt3}+\frac{\delta+\epsilon}{2\sqrt3}
+ \right\},
+\]
+where $\epsilon=r-|Y|^2$. For heights of the same sign this yields
+\[
+ |X-Y|^2\le2r+2Rq/\sqrt3\le F(r),
+\]
+the last difference being $(2R-1)[(R+1/2)/R-q/\sqrt3]\ge0$.
+
+For opposite signs let $t,s$ now denote the absolute heights in
+increasing order. Then $0\le t\le T$. Either horizontal estimate
+can be used since the term $-\delta-\epsilon$ in the squared distance
+absorbs the error in the second. Thus
+\[
+ |X-Y|^2\le 2r+
+ 2\sqrt{r-t^2}\min\{\sqrt{r-s^2},q\}/\sqrt3+2ts .
+\]
+If $s<T$, raising $s$ to $T$ cannot decrease this bound because
+$q\le1/2$. For $s\ge T$ the bound is nondecreasing in $t$ up to $T$,
+since $t/\sqrt{r-t^2}\le 2T$. Substituting $T$ gives
+\[
+ 2r+\min\{\sqrt{r-s^2},q\}/\sqrt3+2Ts .
+\]
+This increases weakly up to $s=h\ge T$ and decreases weakly thereafter,
+since $h/(\sqrt3 q)\ge2T$ by $\sqrt3(1-2r)\le1$. The maximum is $F(r)$.
+
+For equality take $(e_1/2,T)$ and $(-qv_j,-h)$,
+where $\sqrt3\,v_j=(1,-1,-1)$.
+Both have squared norm $r$ and belong to the cell with maximizing
+index corresponding to $(1,1,1)$. Their largest squared distances
+to $P$ are respectively
+$2r+\sqrt{r/3}\le1$ and $2r+2Rq=1$. Their squared separation is
+$F(r)$. Since $h\le1/2$, the exact squared diameter holds also
+with either height cut.
+
+\section{Two caps for a six-set cover}\label{upper}
+
+Only $.30\le r\le3/8$ remains for $K_r$, since the preceding
+construction works below $.30$. Take the two caps $|t|\ge\beta$,
+one for each sign, and the four closed cells in $|t|\le\beta$.
+Again it suffices to prove a strict bound for each cell at
+$\beta=T$, by compactness.
+
+Apply Section~\ref{radial} with $u=v=T$, dropping the enclosing
+ball constraint within the middle band. For the three rays in
+\eqref{three}, \eqref{radius} gives respectively the norms
+\[
+ a=\sqrt{5/4-17r/9}-R/3,\quad
+ b=\sqrt{5/4-5r/3}-R/\sqrt3,\quad
+ c=\sqrt{5/4-r}-R .
+\]
+The squared distance is at most
+\begin{equation}\label{six}
+ 4r-1+\max\big\{a^2+b^2,a^2+c^2,2b^2,8c^2/3,
+ (1+1/\sqrt3)(b^2+c^2)\big\}.
+\end{equation}
+Indeed, the first direction has nonnegative dot product with all
+three types, and two coordinate directions are orthogonal or equal.
+Two vectors of the third type have cosine at least $-1/3$. For
+the last mixed pair the cosine is at least $-1/\sqrt3$, so use
+$2bc\le b^2+c^2$. These bounds include the zero cases.
+
+Each of $a^2,b^2,c^2$ is convex in $r$, being affine minus a positive
+multiple of the geometric mean of two positive affine functions.
+Thus \eqref{six} is convex as well. At the endpoints, squaring gives
+the following strict upper bounds.
+\[
+\begin{array}{c|ccc|c}
+ r&a&b&c&\eqref{six}\\\hline
+ .30&.645&.550&.427&.97\\
+ 3/8&.532&.438&.324&.98
+\end{array}
+\]
+Here the last column uses $1/\sqrt3<.578$ and the three preceding
+bounds. This proves the required six-set cover.
+
+\paragraph{Continuous functions.}
+For each closed cover defined above, one can
+take distances to the covering sets as the functions in
+Section~\ref{stars}, using a constant positive function for an empty
+member. A member containing a point gives value zero there but
+strictly positive distance at every unit neighbor. Thus requiring
+continuous functions in that prescription gives exactly the same
+five-color thresholds.
+
+\paragraph{Other six-set covers.}
+Without the symmetry requirement, six sets for $.306\le r\le3/8$
+also follow from earlier computer-assisted results. Any face of $P$
+has squared circumradius $\tau=8r/9$ and plane distance $\sqrt r/3$
+from zero. Keeping just its three contact constraints and the enclosing
+ball gives the larger region in \cite[(3), Proposition~5]{C}.
+Here $\tau/r=8/9$, whereas the exceptional boxes in that proof have
+$\tau/r<8/9$. For the region with the height cut, compare
+\cite[Definition~4.5, Proposition~4.11 and Section~4.6]{A}.
+Selecting one face does not supply the required action on the labels.
+Our proof uses no numerical certificates.
+
+\paragraph{Contributions and scope.}
+Siyuan Li organized this project and set the goals and review criteria.
+Google Antigravity's Gemini 4 Neon proposed an earlier approach
+using five functions tested on configurations of six points.
+OpenAI Codex with GPT models developed the list formulation,
+constructions and proofs, wrote this paper and conducted the internal
+reviews. There has been no independent human verification.
+We make no claim of priority or of optimality for the size of the finite witness.
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{C}
+L. R. Chalmers,
+\href{https://arxiv.org/abs/2611.17375v1}{\emph{The four-dimensional Borsuk number is five or six}},
+arXiv:2611.17375v1 (2026).
+
+\bibitem{E}
+P. Erd\H{o}s, Z. F\"uredi, A. Hajnal, P. Komj\'ath, V. R\"odl
+and \'A. Seress,
+\href{https://doi.org/10.1016/0012-365X(86)90065-8}{\emph{Coloring graphs with locally few colors}},
+Discrete Math. \textbf{59} (1986), 21--34.
+
+\bibitem{P}
+S. Li,
+\href{https://github.com/SatoriYoukai/borsuk-packing-conditions/blob/c3df60f26f38a7d228d0d2224f58162d7bd224ee/main.pdf}{\emph{Packing conditions for five-part Borsuk partitions in four dimensions}},
+GitHub repository \texttt{borsuk-packing-conditions}, revision
+\texttt{c3df60f2} (2026).
+
+\bibitem{T}
+Sager611,
+\href{https://github.com/Sager611/riemann/blob/b97290c701a9323ff20b5c8e51fbf8cbc87a7ce2/Borsuk/agents/crux/T4_note.md}{\emph{Theorem T4}},
+GitHub repository \texttt{riemann}, revision \texttt{b97290c7},
+2 December 2026.
+
+\bibitem{R}
+Sager611,
+\href{https://github.com/Sager611/riemann/blob/2c596f0996ab6174b3d721844be4cfcd1914362d/Borsuk/agents/crux3/m4_structure.md}{\emph{Structure of the four-contact regime below T4}},
+Section B, GitHub repository \texttt{riemann}, revision
+\texttt{2c596f09}, 2 December 2026.
+
+\bibitem{N}
+Sager611,
+\href{https://github.com/Sager611/riemann/blob/255c0e577a29ee98415325b401239503c3771af3/Borsuk/dims/n4.md}{\emph{$n=4$ --- open}},
+GitHub repository \texttt{riemann}, revision \texttt{255c0e57},
+entries for 16--18 December 2026.
+
+\bibitem{S}
+Sager611,
+\href{https://github.com/Sager611/riemann/blob/e359585cbc357d214920880a73748ffc9b470fd2/Borsuk/agents/borsukball4/BARRIER.md}{\emph{A 28-point obstruction to all Klein-four-equivariant covers}},
+GitHub repository \texttt{riemann}, revision
+\texttt{e359585c}, 30 December 2026.
+
+\bibitem{M}
+Sager611,
+\href{https://github.com/Sager611/riemann/blob/e359585cbc357d214920880a73748ffc9b470fd2/Borsuk/agents/borsukball4/PROOF.md}{\emph{Ball-cut four-contact meshes}},
+GitHub repository \texttt{riemann}, revision
+\texttt{e359585c}, 30 December 2026.
+
+\bibitem{A}
+A. Tolmachev,
+\href{https://arxiv.org/abs/2611.16775v1}{\emph{Novel upper bounds for Borsuk numbers from contact points and spherical partitions}},
+arXiv:2611.16775v1 (2026).
+\end{thebibliography}
+\end{document}
